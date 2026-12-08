@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Spanish for expats in Spain | [Your name]</title>
+<meta name="description" content="Spanish lessons for professionals relocating to Spain and Erasmus students, taught by a language teacher who has lived the expat life in several Spanish cities.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,400&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ivory:#F8EEE7; --champagne:#EAD5C9; --rose:#D88B99; --blush:#F1C9C7; --espresso:#38221F;
+  --serif:'Fraunces',Georgia,serif; --sans:'Figtree',system-ui,sans-serif;
+}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{background:var(--ivory);color:var(--espresso);font:400 1.0625rem/1.65 var(--sans)}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--espresso);outline-offset:3px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 1.5rem}
+.narrow{max-width:680px}
+h1,h2,h3{font-family:var(--serif);font-weight:600;line-height:1.15}
+h1{font-size:clamp(2.4rem,6vw,4.2rem);letter-spacing:-.02em}
+h2{font-size:clamp(1.8rem,4vw,2.6rem);margin-bottom:1rem}
+h3{font-size:1.3rem;margin-bottom:.4rem}
+p+p{margin-top:1rem}
+section{padding:5rem 0}
+.alt{background:var(--champagne)}
+
+/* nav */
+header{position:sticky;top:0;z-index:5;background:rgba(248,238,231,.94);backdrop-filter:blur(6px);border-bottom:1px solid var(--champagne)}
+header .wrap{display:flex;justify-content:space-between;align-items:center;padding-top:.8rem;padding-bottom:.8rem}
+.logo{font-family:var(--serif);font-weight:600;font-size:1.2rem;text-decoration:none}
+nav{display:flex;gap:1.4rem;align-items:center}
+nav a{text-decoration:none;font-weight:500;font-size:.95rem}
+nav a:hover{text-decoration:underline}
+.btn{display:inline-block;background:var(--rose);color:var(--espresso);font-weight:600;padding:.85rem 1.6rem;border-radius:999px;text-decoration:none;border:2px solid var(--rose);transition:background .2s}
+.btn:hover{background:var(--blush)}
+.btn.ghost{background:transparent;border-color:var(--espresso)}
+.btn.ghost:hover{background:var(--blush)}
+nav .btn{padding:.5rem 1.1rem;font-size:.9rem}
+
+/* hero */
+.hero{padding:4.5rem 0 0;overflow:hidden}
+.hero .lead{font-size:1.2rem;max-width:560px;margin:1.4rem 0 2rem}
+.hero em{font-family:var(--serif);font-style:italic;font-weight:400}
+.cta-row{display:flex;gap:1rem;flex-wrap:wrap}
+
+/* arches: the one memorable element */
+.arches{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;align-items:end;margin-top:3.5rem}
+.arch{margin:0;position:relative;background:var(--blush);border-radius:999px 999px 0 0;overflow:hidden;display:flex;align-items:flex-end}
+.arch:nth-child(1){height:300px}.arch:nth-child(2){height:380px;background:var(--rose)}
+.arch:nth-child(3){height:340px;background:var(--champagne)}.arch:nth-child(4){height:420px}
+.arch img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.arch figcaption{position:relative;width:100%;padding:.7rem 1rem;font-size:.85rem;font-weight:500;background:rgba(248,238,231,.88)}
+
+/* value */
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:2.5rem;margin-top:2.5rem}
+.cols p{font-size:1rem}
+.intro{max-width:640px}
+
+/* quote bands */
+.quote{background:var(--blush);padding:4rem 0;text-align:center}
+.quote blockquote{font-family:var(--serif);font-style:italic;font-weight:400;font-size:clamp(1.5rem,3.6vw,2.4rem);line-height:1.3;max-width:800px;margin:0 auto}
+.quote small{display:block;margin-top:1rem;font-family:var(--sans);font-style:normal;font-size:.9rem}
+
+/* story */
+.story{display:grid;grid-template-columns:1fr 1fr;gap:4rem;align-items:start}
+.photo{aspect-ratio:3/4;background:var(--blush);border-radius:999px 999px 0 0;overflow:hidden;position:relative}
+.photo img{width:100%;height:100%;object-fit:cover;position:absolute;inset:0}
+
+/* difficulties */
+.diff{list-style:none;padding:0;margin-top:2.5rem;display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:1.2rem}
+.diff li{background:var(--ivory);padding:1.5rem 1.6rem;border-left:5px solid var(--rose);border-radius:0 18px 18px 0}
+.diff p{font-size:.98rem}
+
+/* method */
+.method{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:2rem;margin-top:2.5rem}
+.method div{border-top:3px solid var(--rose);padding-top:1rem}
+
+/* about */
+.about{display:grid;grid-template-columns:1fr 1.4fr;gap:4rem;align-items:center}
+.facts{list-style:none;padding:0;margin-top:1.4rem}
+.facts li{padding:.55rem 0;border-bottom:1px solid var(--champagne)}
+.placeholder{background:var(--blush);padding:0 .3rem;border-radius:4px}
+
+/* contact */
+.contact{text-align:center}
+.contact .narrow{margin:0 auto}
+.contact p{margin:1rem 0 2rem}
+footer{padding:2rem 0;text-align:center;font-size:.9rem;border-top:1px solid var(--champagne)}
+
+@media (max-width:800px){
+  .arches{grid-template-columns:repeat(2,1fr)}
+  .arch:nth-child(n){height:260px}
+  .arch:nth-child(2),.arch:nth-child(4){height:320px}
+  .story,.about{grid-template-columns:1fr;gap:2rem}
+  .photo{max-width:320px}
+  nav a:not(.btn){display:none}
+  section{padding:3.5rem 0}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <a class="logo" href="#top">[Your name] · Español</a>
+    <nav aria-label="Main">
+      <a href="#why">Why Spanish</a>
+      <a href="#story">My story</a>
+      <a href="#method">Method</a>
+      <a href="#about">About me</a>
+      <a class="btn" href="#contact">Book a free call</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+<section class="hero">
+  <div class="wrap">
+    <h1>You moved to Spain.<br>Now let Spain <em>move into you.</em></h1>
+    <p class="lead">Spanish lessons for professionals relocating for work and Erasmus students taking the leap. Practical, human and built around the real life you are about to live here.</p>
+    <div class="cta-row">
+      <a class="btn" href="#contact">Book a free intro call</a>
+      <a class="btn ghost" href="#story">Read my story</a>
+    </div>
+    <div class="arches">
+      <figure class="arch"><img src="images/alhambra.jpg" alt="The Alhambra in Granada" onerror="this.remove()"><figcaption>Granada</figcaption></figure>
+      <figure class="arch"><img src="images/sagrada-familia.jpg" alt="Sagrada Família in Barcelona" onerror="this.remove()"><figcaption>Barcelona</figcaption></figure>
+      <figure class="arch"><img src="images/plaza-espana.jpg" alt="Plaza de España in Seville" onerror="this.remove()"><figcaption>Sevilla</figcaption></figure>
+      <figure class="arch"><img src="images/alcazaba.jpg" alt="The Alcazaba of Almería" onerror="this.remove()"><figcaption>Almería</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section id="why" class="alt">
+  <div class="wrap">
+    <h2>Why learning Spanish changes your time in Spain</h2>
+    <p class="intro">You can survive in Spain with English. Plenty of people do. But surviving and living here are two different experiences, and the gap between them is language.</p>
+    <div class="cols">
+      <div><h3>At work</h3><p>Meetings are in English, but the coffee break, the lunch and the decisions that happen in corridors are in Spanish. Speaking it earns trust faster than any CV.</p></div>
+      <div><h3>In the paperwork</h3><p>Rental contracts, the NIE, the bank, the doctor. Understanding what you sign and being understood saves time, money and stress.</p></div>
+      <div><h3>In daily life</h3><p>The neighbour who greets you, the bar where they learn your order, the friend who finally switches to Spanish because you can follow. This is where belonging starts.</p></div>
+    </div>
+  </div>
+</section>
+
+<div class="quote">
+  <div class="wrap">
+    <blockquote>“Your brain doesn’t store words. It stores moments that mattered.”</blockquote>
+  </div>
+</div>
+
+<section id="story">
+  <div class="wrap story">
+    <div>
+      <h2>I know this move because I made it</h2>
+      <p>I arrived in Spain as an expat, and since then I have lived in <span class="placeholder">[city 1]</span>, <span class="placeholder">[city 2]</span> and now Almería. Each city taught me something different: how Spanish sounds, how fast it is and how much it changes from one place to the next.</p>
+      <p><span class="placeholder">[Add 2–3 sentences: a moment you felt lost with the language, and the moment it clicked.]</span></p>
+      <p>What I learned is that classroom Spanish and street Spanish are not the same thing. My lessons bridge that gap, because I had to cross it myself.</p>
+    </div>
+    <div class="photo"><img src="images/profile.jpg" alt="[Your name], Spanish teacher" onerror="this.remove()"></div>
+  </div>
+</section>
+
+<section class="alt">
+  <div class="wrap">
+    <h2>Where I see expats get stuck</h2>
+    <p class="intro">After years of watching colleagues, friends and students, the same walls appear again and again. None of them mean you are bad at languages.</p>
+    <ul class="diff">
+      <li><h3>Ser or estar?</h3><p>Two verbs for “to be” feels unfair. The trick is to stop translating and start thinking in situations.</p></li>
+      <li><h3>Speed and swallowed sounds</h3><p>In southern Spain, final sounds often vanish. What you learned from a textbook is not always what you hear at the bar.</p></li>
+      <li><h3>Por or para?</h3><p>Small words, big confusion. They need context and repetition, not a long rule list.</p></li>
+      <li><h3>Tú or usted?</h3><p>Knowing which to use with your landlord, your boss or your neighbour is as much culture as grammar.</p></li>
+      <li><h3>The fear of speaking</h3><p>The most common block of all. Many people understand far more than they dare to say.</p></li>
+      <li><h3>English as a comfort zone</h3><p>Locals are kind and switch to English. It feels helpful, yet it quietly stops your progress.</p></li>
+    </ul>
+  </div>
+</section>
+
+<div class="quote">
+  <div class="wrap">
+    <blockquote>“Fluency is a habit your brain builds, not a list you memorise.”</blockquote>
+  </div>
+</div>
+
+<section id="method">
+  <div class="wrap">
+    <h2>How I teach: with your brain, not against it</h2>
+    <p class="intro">My lessons draw on what neurolinguistics tells us about how adults acquire a new language. In practice that means:</p>
+    <div class="method">
+      <div><h3>Meaning before rules</h3><p>We learn through real situations from your life: your office, your flat, your city. Grammar appears when you need it.</p></div>
+      <div><h3>Emotion and memory</h3><p>We remember what matters to us. Lessons connect new language to your goals and your experiences so it sticks.</p></div>
+      <div><h3>Little and often</h3><p>Regular, spaced practice builds lasting memory more effectively than occasional long sessions.</p></div>
+      <div><h3>Speak from day one</h3><p>Your brain learns to speak by speaking. In a safe, encouraging space, mistakes become part of the process.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="about" class="alt">
+  <div class="wrap about">
+    <div class="photo"><img src="images/teaching.jpg" alt="[Your name] teaching" onerror="this.remove()"></div>
+    <div>
+      <h2>About me</h2>
+      <p>I’m <span class="placeholder">[Your name]</span>, a language teacher and expat living in Spain. <span class="placeholder">[One or two sentences about your teaching philosophy.]</span></p>
+      <ul class="facts">
+        <li><strong>Languages:</strong> <span class="placeholder">[e.g. Spanish (native/fluent), English…]</span></li>
+        <li><strong>Experience:</strong> <span class="placeholder">[X years teaching, types of students]</span></li>
+        <li><strong>Qualifications:</strong> <span class="placeholder">[degrees, certificates, e.g. DELE examiner, TEFL…]</span></li>
+        <li><strong>Lessons:</strong> online or in person in Almería, one to one or small groups</li>
+        <li><strong>Levels:</strong> from absolute beginner (A1) to advanced (C1)</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="contact">
+  <div class="wrap narrow">
+    <h2>Ready to start your Spanish?</h2>
+    <p>Book a free 20-minute call. We’ll talk about your situation, your level and your goals, and I’ll suggest a plan that fits your life in Spain.</p>
+    <a class="btn" href="mailto:your@email.com?subject=Spanish%20lessons">Write to me</a>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">© 2026 [Your name] · Spanish for expats in Spain</div>
+</footer>
+
+</body>
+</html>
